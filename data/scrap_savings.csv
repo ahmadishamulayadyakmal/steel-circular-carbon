@@ -1,0 +1,5 @@
+per_tonne_of_scrap_used,avoids,amount,unit,source
+1 t scrap,CO2 emissions,1.5,t CO2,World Steel Association / Bureau of International Recycling (BIR)
+1 t scrap,Iron ore consumption,1.4,t,World Steel Association / Bureau of International Recycling (BIR)
+1 t scrap,Coal consumption,740.0,kg,World Steel Association / Bureau of International Recycling (BIR)
+1 t scrap,Limestone consumption,120.0,kg,World Steel Association / Bureau of International Recycling (BIR)

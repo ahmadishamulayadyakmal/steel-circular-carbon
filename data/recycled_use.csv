@@ -1,0 +1,9 @@
+entity,year,recycled_steel_use_mt,crude_steel_mt,recycled_share_pct,value_type,source
+World,2023,630.0,,,estimate,"Bureau of International Recycling (BIR) and worldsteel: some 630 Mt of recycled steel used each year in global steel production, preventing almost 950 Mt of CO2 emissions"
+World,2025,630.0,,,estimate,BIR World Steel Recycling in Figures 17th edition (2021-2025): same ~630 Mt/yr estimate repeated; SteelOrbis summary
+China,2016,90.0,,,reported,BIR 2021 via ANU policy brief (China's green steel plans)
+China,2020,220.0,,,reported,BIR 2021 via ANU policy brief (China's green steel plans)
+China,2022,215.31,,,reported,BIR World Steel Recycling in Figures (2022 data)
+China,2024,236.42,,,projection,"Analyst projection reported by SteelRadar, 2025 China Metal New Materials and Circular Economy conference — projection, not reported actual"
+China,2025,227.0,960.8,23.6,reported,"BIR World Steel Recycling in Figures 17th edition (2021-2025), via SteelOrbis/SteelRadar summaries"
+Turkey,2025,,40.9,86.8,reported,BIR World Steel Recycling in Figures 17th edition (2021-2025); crude steel 40.9 Mt is worldsteel 2025

@@ -1,0 +1,10 @@
+indicator,value,unit,year,source,notes
+crude_steel_production,16.8,Mt,2023,World Steel Association via Eco-Business (AEER analysis),
+crude_steel_production,18.6,Mt,2024,World Steel in Figures 2026,
+crude_steel_production,19.0,Mt,2025,World Steel in Figures 2026,worldsteel estimate
+bf_bof_share_of_production,80,%,2023,"Asia-Europe Environment and Energy Research (AEER) via Eco-Business","Approximate; AEER: around 80% of Indonesia's steel is BF-BOF"
+eaf_share_of_production,20,%,2023,"Asia-Europe Environment and Energy Research (AEER) via Eco-Business","Approximate; AEER: EAF about 20% of output"
+eaf_share_of_capacity,42.5,%,2025,"Global Energy Monitor (GEM) database via LSE Grantham Research Institute","Capacity share, not production share — do not mix with the 20% production figure"
+eaf_share_of_planned_expansion,5.4,%,2025,"Global Energy Monitor (GEM) database via LSE Grantham Research Institute","Share of planned new capacity using EAF"
+planned_capacity_additions_se_asia,466,Mt/yr,2025,"Global Energy Monitor (GEM) database via LSE Grantham Research Institute","India, Indonesia, Malaysia and Vietnam combined planned additions; only 12.8% (60 Mtpa) EAF"
+indonesia_output_growth_to_2060,12,x,2060,"Asia-Europe Environment and Energy Research (AEER) via Eco-Business","AEER estimate: output could grow twelvefold by 2060; emissions 11.7x from 2023 if coal-based production continues"

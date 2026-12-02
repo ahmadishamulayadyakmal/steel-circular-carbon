@@ -1,0 +1,7 @@
+scope,base_year,crude_steel_mt,base_eaf_pct,scenario_eaf_pct,scenario_label,base_avg_co2_intensity_t_per_t,scenario_avg_co2_intensity_t_per_t,base_total_co2_mt,scenario_total_co2_mt,co2_saving_vs_baseline_mt,assumption
+China,2025,960.8,10.6,15.0,"2025 EAF target (15%, missed)",2.165,2.092,2080.2,2010.5,69.8,Constant crude output; non-EAF share treated as BF-BOF at 2.34 t CO2/t; scrap-EAF at 0.69 t CO2/t (worldsteel 2024)
+China,2025,960.8,10.6,20.0,2030 EAF target (20%+),2.165,2.01,2080.2,1931.2,149.0,Constant crude output; non-EAF share treated as BF-BOF at 2.34 t CO2/t; scrap-EAF at 0.69 t CO2/t (worldsteel 2024)
+China,2025,960.8,10.6,30.3,World-average EAF share,2.165,1.84,2080.2,1767.9,312.3,Constant crude output; non-EAF share treated as BF-BOF at 2.34 t CO2/t; scrap-EAF at 0.69 t CO2/t (worldsteel 2024)
+China,2025,960.8,10.6,50.0,Half of output via EAF,2.165,1.515,2080.2,1455.6,624.6,Constant crude output; non-EAF share treated as BF-BOF at 2.34 t CO2/t; scrap-EAF at 0.69 t CO2/t (worldsteel 2024)
+World,2025,1848.9,30.3,41.0,EAF capacity share projected >41% by 2030 (BCG/SteelRadar) applied as production share,1.84,1.663,3402.1,3075.6,326.4,Constant crude output; non-EAF share treated as BF-BOF at 2.34 t CO2/t; scrap-EAF at 0.69 t CO2/t (worldsteel 2024)
+Indonesia,2025,19.0,20.0,42.5,EAF production share raised to current EAF capacity share,2.01,1.639,38.2,31.1,7.1,Constant crude output; non-EAF share treated as BF-BOF at 2.34 t CO2/t; scrap-EAF at 0.69 t CO2/t (worldsteel 2024)

@@ -1,0 +1,9 @@
+country,year,crude_steel_mt,bof_pct,eaf_pct,other_pct,source
+China,2025,960.8,89.4,10.6,0.0,World Steel in Figures 2026 (via china-steel-overview process_2025.csv)
+India,2025,164.9,42.3,57.7,0.0,World Steel in Figures 2026 (via china-steel-overview process_2025.csv)
+Japan,2025,80.7,74.2,25.8,0.0,World Steel in Figures 2026 (via china-steel-overview process_2025.csv)
+United States,2025,81.9,28.7,71.3,0.0,World Steel in Figures 2026 (via china-steel-overview process_2025.csv)
+European Union (27),2025,126.0,54.2,45.8,0.0,World Steel in Figures 2026 (via china-steel-overview process_2025.csv)
+World,2025,1848.9,69.4,30.3,0.3,World Steel in Figures 2026 (via china-steel-overview process_2025.csv)
+China,2024,1005.1,,10.2,,World Steel in Figures 2026; EAF 10.2% in 2024 (china-steel-overview decarbonization.csv)
+World,2024,1886.8,,29.1,,World Steel Association via GMK Center (EAF 29.1% in 2024)

@@ -1,0 +1,5 @@
+route,co2_t_per_t_crude_steel,ghg_t_per_t_crude_steel,energy_gj_per_t_crude_steel,year,source,notes
+BF-BOF,2.34,2.66,24.2,2024,World Steel Association — Climate change and the production of iron and steel (policy paper); energy: IRENA 2023 citing WSA 2024c,CO2/GHG scope 1+2+3 as reported by worldsteel; energy is IRENA/WSA figure for 2023
+Scrap-EAF,0.69,0.71,,2024,World Steel Association — Climate change and the production of iron and steel (policy paper),Energy left blank: no single published GJ/t figure in the same vintage; IEA notes scrap-based production needs about one-eighth the energy of ore-based production
+DRI-EAF (natural gas),1.47,1.66,23.13,2024,World Steel Association — Climate change and the production of iron and steel (policy paper); energy: IRENA 2023 citing WSA 2024c,CO2/GHG scope 1+2+3 as reported by worldsteel; DRI-EAF values are estimates
+World average,1.92,2.18,20.95,2024,"World Steel in Figures 2026, sustainability indicators (via china-steel-overview decarbonization.csv)",Energy 20.95 GJ/t is the worldsteel reporting-company sample average

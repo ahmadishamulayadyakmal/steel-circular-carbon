@@ -1,0 +1,5 @@
+scenario,year,scrap_use_mt,co2_reduction_vs_2020_mt_per_year,source,value_type
+Business as usual,2020,224,,Global Efficiency Intelligence — China's Steel Transformation (scrap-EAF study),modelled
+Business as usual,2050,397,383.0,Global Efficiency Intelligence — China's Steel Transformation (scrap-EAF study),modelled
+Net zero,2050,487,657.0,Global Efficiency Intelligence — China's Steel Transformation (scrap-EAF study),modelled
+Plan target,2030,300,,China industrial resource-recycling plan target as reported by UDFSpace,reported plan target (secondary source)
