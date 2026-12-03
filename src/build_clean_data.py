@@ -86,6 +86,17 @@ def main():
     assert abs(china25["recycled_steel_use_mt"] / china25["crude_steel_mt"] * 100
                - china25["recycled_share_pct"]) < 0.1
 
+    # H1 2026 rows are partial-year only: every 2026 row must carry the
+    # H1 flag, and every H1 share present must recompute from use/crude.
+    h1 = use[use["year"] == 2026]
+    assert len(h1) == 6, f"expected 6 H1 2026 rows, got {len(h1)}"
+    assert h1["value_type"].str.contains("H1").all(), \
+        "every 2026 row must be flagged H1 (partial-year)"
+    for _, r in h1.dropna(subset=["crude_steel_mt",
+                                  "recycled_share_pct"]).iterrows():
+        assert abs(r["recycled_steel_use_mt"] / r["crude_steel_mt"] * 100
+                   - r["recycled_share_pct"]) < 0.1, r["entity"]
+
     # --- scenarios ---
     rows = [
         scenario_row("China", 2025, 960.8, 10.6, 15.0, "2025 EAF target (15%, missed)"),

@@ -56,6 +56,25 @@ def main():
     china25 = recycled[(recycled["entity"] == "China") & (recycled["year"] == 2025)].iloc[0]
     check("China recycled use 227 Mt in 2025", china25["recycled_steel_use_mt"] == 227)
     check("China recycled share 23.6% in 2025", china25["recycled_share_pct"] == 23.6)
+    # H1 2026 partial-year rows (BIR 17th ed., Jan-Jun 2026 update).
+    h1 = recycled[recycled["year"] == 2026]
+    check("Six H1 2026 rows", len(h1) == 6)
+    check("All 2026 rows flagged H1 (partial-year)",
+          bool(h1["value_type"].str.contains("H1").all()))
+    check("China recycled use 101.32 Mt in H1 2026",
+          float(h1.loc[h1["entity"] == "China",
+                       "recycled_steel_use_mt"].iloc[0]) == 101.32)
+    check("India recycled use 22.5 Mt in H1 2026",
+          float(h1.loc[h1["entity"] == "India",
+                       "recycled_steel_use_mt"].iloc[0]) == 22.5)
+    check("Key markets recycled use 234.1 Mt in H1 2026",
+          float(h1.loc[h1["entity"] == "Key reporting markets",
+                       "recycled_steel_use_mt"].iloc[0]) == 234.1)
+    check("India H1 2026 share 25.9% recomputes from use/crude",
+          abs(float(h1.loc[h1["entity"] == "India",
+                           "recycled_steel_use_mt"].iloc[0])
+              / float(h1.loc[h1["entity"] == "India",
+                             "crude_steel_mt"].iloc[0]) * 100 - 25.9) < 0.1)
     china16 = recycled[(recycled["entity"] == "China") & (recycled["year"] == 2016)].iloc[0]
     check("China recycled use 90 Mt in 2016", china16["recycled_steel_use_mt"] == 90)
     check("US recycled share 70.3% in 2023",

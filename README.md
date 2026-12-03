@@ -55,7 +55,12 @@ steel recycle the smallest share of it.
 - China is still the world's largest scrap user in absolute terms:
   recycled steel use rose from **90 Mt in 2016** to **220 Mt in
   2020** and **227 Mt in 2025**. The 2024 figure in the data
-  (236.42 Mt) is an analyst projection, flagged as such.
+  (236.42 Mt) is an analyst projection, flagged as such. The first
+  half of 2026 kept the pattern: China's recycled use fell 7.1%
+  year on year to **101.32 Mt in H1 2026** (BIR), while India's
+  surged 17% to 22.5 Mt and the US rose 9.3% to 29.4 Mt. H1 figures
+  are partial-year and flagged as such in the data — they are not
+  full-year totals.
 - Why so little EAF? China built most of its steel-using stock
   recently, so end-of-life scrap is still limited — steel lasts
   decades in buildings and vehicles, so today's scrap reflects what
@@ -133,6 +138,7 @@ China production series is shared with
   is a different measure from a different database — the README keeps
   them apart for that reason.
 - Scrap-use figures mix reported actuals (2016, 2020, 2022, 2025) with
-  one flagged 2024 projection and modelled 2050 outlooks; each row in
-  the CSVs carries its own `value_type` and source.
+  one flagged 2024 projection, modelled 2050 outlooks, and flagged
+  H1 2026 partial-year figures; each row in the CSVs carries its own
+  `value_type` and source.
 - The analysis is descriptive, not causal.
