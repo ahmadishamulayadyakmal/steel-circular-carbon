@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/steel-market-china-indonesia/tree/main/carbon
+
 # Steel Circular Carbon: Scrap, EAF, and the Carbon Cost of a Tonne of Steel
 
 How much carbon does the steel route decide — and how much scrap do
